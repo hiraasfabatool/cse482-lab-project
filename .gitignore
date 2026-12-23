@@ -1,0 +1,15 @@
+# Java / Maven (Part A)
+target/
+*.class
+
+# Node / Cypress (Part B)
+node_modules/
+part-b-cypress/cypress/videos/
+part-b-cypress/cypress/screenshots/
+part-b-cypress/cypress/downloads/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.log

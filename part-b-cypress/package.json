@@ -1,0 +1,17 @@
+{
+  "name": "cse482-cypress-e2e",
+  "version": "1.0.0",
+  "description": "CSE482 Lab Project - Part B: Cypress End-to-End tests for saucedemo.com",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test": "cypress run",
+    "test:login": "cypress run --spec cypress/e2e/login.cy.js",
+    "test:navigation": "cypress run --spec cypress/e2e/navigation.cy.js",
+    "test:form": "cypress run --spec cypress/e2e/form.cy.js",
+    "test:task2": "cypress run --spec cypress/e2e/assertions.cy.js"
+  },
+  "devDependencies": {
+    "cypress": "^13.15.0"
+  }
+}
